@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --ifm-color-primary: #e34d2f;
+  --ifm-color-primary-dark: #ce3c20;
+  --ifm-color-primary-darker: #c2391e;
+  --ifm-color-primary-light: #e96248;
+  --ifm-color-primary-lighter: #eb7059;
+  --ifm-font-family-base: 'Space Grotesk', system-ui, sans-serif;
+  --ifm-heading-font-family: 'Space Grotesk', system-ui, sans-serif;
+  --ifm-code-font-size: 90%;
+  --ifm-background-color: #f4f1ea;
+  --ifm-navbar-background-color: #f4f1ea;
+  --ifm-navbar-height: 72px;
+  --ifm-toc-border-color: #d8d0c4;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #ff795b;
+  --ifm-color-primary-dark: #ff5a36;
+  --ifm-background-color: #171716;
+  --ifm-navbar-background-color: #171716;
+  --ifm-toc-border-color: #3d3934;
+}
+
+body { letter-spacing: -0.01em; }
+.navbar { border-bottom: 1px solid var(--ifm-toc-border-color); box-shadow: none; }
+.navbar__title, .navbar__link { font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: .78rem; }
+.navbar__title { font-family: 'DM Mono', monospace; }
+.navbar__logo img { height: 28px; }
+.theme-doc-sidebar-container { border-right: 1px solid var(--ifm-toc-border-color); }
+.menu__link { border-radius: 6px; font-size: .92rem; }
+.menu__link--active { color: var(--ifm-color-primary); background: color-mix(in srgb, var(--ifm-color-primary) 10%, transparent); font-weight: 600; }
+.theme-doc-markdown h1 { font-size: clamp(2.5rem, 6vw, 4.7rem); line-height: .98; letter-spacing: -.07em; max-width: 800px; }
+.theme-doc-markdown h2 { margin-top: 3rem; border-top: 1px solid var(--ifm-toc-border-color); padding-top: 1.25rem; letter-spacing: -.04em; }
+.theme-doc-markdown h3 { letter-spacing: -.03em; }
+.theme-doc-markdown > p:first-of-type { font-size: 1.12rem; max-width: 680px; color: var(--ifm-color-emphasis-700); }
+table { display: table; width: 100%; }
+th { font-family: 'DM Mono', monospace; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
+blockquote, .alert { border-radius: 8px; }
+.footer { background: #1f1e1b; }
+.footer__title { font-family: 'DM Mono', monospace; text-transform: uppercase; font-size: .75rem; letter-spacing: .06em; }
+.theme-doc-breadcrumbs { font-family: 'DM Mono', monospace; font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; }
+@media (max-width: 996px) { .theme-doc-markdown h1 { font-size: 3rem; } }
